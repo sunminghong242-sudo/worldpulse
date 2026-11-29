@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-11-29T16:21:38+08:00",
-  "edition": "早报",
+  "updated_at": "2026-11-30T05:10:17+08:00",
+  "edition": "晚报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 3,
-  "feed_failures": 9,
+  "feed_successes": 1,
+  "feed_failures": 11,
   "translation_failures": 0,
   "items": [
     {
@@ -71,36 +71,6 @@
       "translation_status": "original"
     },
     {
-      "id": "c6799c0231be609f",
-      "category": "world",
-      "title": "章俊 ： 2026年APEC会议的五大亮点 开放合作与大国协调",
-      "original_language": "chinese",
-      "source": "163.com",
-      "url": "https://www.163.com/dy/article/LCQIR70B0519IGF7.html",
-      "published_at": "2026-11-28T02:30:00+00:00",
-      "score": 127.85,
-      "headline": "章俊 ： 2026年APEC会议的五大亮点 开放合作与大国协调",
-      "summary": "章俊：2026年APEC会议的五大亮点 —— 开放合作与大国协调,能源,章俊,开放合作,apec会议,一带一路倡议",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
-      "id": "9b56e6b917775dc1",
-      "category": "world",
-      "title": "特朗普认为普京与泽连斯基之间的仇恨是实现和平的最大障碍",
-      "original_language": "chinese",
-      "source": "voachinese.com",
-      "url": "https://www.voachinese.com/a/president-trump-says-hatred-between-putin-zelenskyy-is-biggest-obstacle-to-peace-20261127/8228692.html",
-      "published_at": "2026-11-27T22:45:00+00:00",
-      "score": 127.8,
-      "headline": "特朗普认为普京与泽连斯基之间的仇恨是实现和平的最大障碍",
-      "summary": "美国总统唐纳德·特朗普(Donald Trump)表示，俄罗斯总统弗拉基米尔·普京(Vladimir Putin)与乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)之间的个人敌意是结束战争的主要障碍。他同时敦促莫斯科减轻其对整个欧洲的军事压力。",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
       "id": "760836ac7998034e",
       "category": "world",
       "title": "梅朗雄 ： 若当选法国总统 将立即重启与中国对话",
@@ -126,7 +96,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-11-29T08:21:38.902085+00:00",
+      "published_at": "2026-11-29T21:10:17.231076+00:00",
       "score": 199
     },
     {
@@ -140,7 +110,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-11-29T08:21:38.902085+00:00",
+      "published_at": "2026-11-29T21:10:17.231076+00:00",
       "score": 198
     },
     {
@@ -154,7 +124,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-11-29T08:21:38.902085+00:00",
+      "published_at": "2026-11-29T21:10:17.231076+00:00",
       "score": 197
     },
     {
@@ -203,6 +173,36 @@
       "translation_status": "original"
     },
     {
+      "id": "ff1b123ea2200f22",
+      "category": "finance",
+      "title": "Why SocGen Says Stocks Wont See a Sustained Rally Until March",
+      "original_language": "english",
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
+      "published_at": "2026-11-29T16:15:00+00:00",
+      "score": 131.76,
+      "headline": "Why SocGen Says Stocks Wont See a Sustained Rally Until March",
+      "summary": "Investors shouldn't expect a lasting stock rally until next March, with coming Fed rate hikes standing in the way of a new bull run, SocGen said.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "024327ec8ccc1822",
+      "category": "finance",
+      "title": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
+      "original_language": "english",
+      "source": "aol.com",
+      "url": "https://www.aol.com/articles/socgen-says-stocks-won-t-151001000.html",
+      "published_at": "2026-11-29T16:45:00+00:00",
+      "score": 130.73,
+      "headline": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
+      "summary": "Investors shouldn't expect a lasting stock rally until next March, with coming Fed rate hikes standing in the way of a new bull run, SocGen said.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
       "id": "9b00f648e2c67a0a",
       "category": "finance",
       "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
@@ -210,41 +210,11 @@
       "source": "english.aawsat.com",
       "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
       "published_at": "2026-11-28T17:45:00+00:00",
-      "score": 130.93,
+      "score": 126.66,
       "headline": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
       "summary": "Iran's currency plunged ‌to a record low on Saturday, approaching the psychological threshold of 3 million rials to the US dollar, amid rising inflati…",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "3470d43339dd6736",
-      "category": "finance",
-      "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
-      "original_language": "english",
-      "source": "arabnews.com",
-      "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
-      "published_at": "2026-11-28T17:45:00+00:00",
-      "score": 129.73,
-      "headline": "Arab News",
-      "summary": "Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
-      "summary_basis": "原标题提炼",
-      "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "2923c38d1dd5627b",
-      "category": "finance",
-      "title": "《 金融股 》 華南金估央行年底升息 明年台灣經濟穩健成長 、 台幣偏升 - 財經",
-      "original_language": "chinese",
-      "source": "chinatimes.com",
-      "url": "https://www.chinatimes.com/realtimenews/20261127001063-260410",
-      "published_at": "2026-11-27T01:45:00+00:00",
-      "score": 126.8,
-      "headline": "《 金融股 》 華南金估央行年底升息",
-      "summary": "國內外市場近期動盪，華南金（2880）總經理蕭玉美26日於法說會表示，儘管有高油價、利率走向及地緣政治不確定性因素，AI發展仍將帶動經濟成長，2027年台灣經濟成長率在高基期之下將可維持穩健成長。針對新台幣匯率動",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
       "translation_status": "original"
     }
   ]
