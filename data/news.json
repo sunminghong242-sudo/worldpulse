@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-13T13:04:53+08:00",
+  "updated_at": "2026-12-14T12:08:58+08:00",
   "edition": "早报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 0,
-  "feed_failures": 12,
+  "feed_successes": 1,
+  "feed_failures": 11,
   "translation_failures": 0,
   "items": [
     {
@@ -21,7 +21,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-13T05:04:53.256770+00:00",
+      "published_at": "2026-12-14T04:08:58.314090+00:00",
       "score": 199
     },
     {
@@ -35,7 +35,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-13T05:04:53.256770+00:00",
+      "published_at": "2026-12-14T04:08:58.314090+00:00",
       "score": 198
     },
     {
@@ -49,8 +49,53 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-13T05:04:53.256770+00:00",
+      "published_at": "2026-12-14T04:08:58.314090+00:00",
       "score": 197
+    },
+    {
+      "id": "bd3c7f189c861e4e",
+      "category": "tech",
+      "title": "OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthropic",
+      "original_language": "english",
+      "source": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2645373/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic",
+      "published_at": "2026-12-13T16:45:00+00:00",
+      "score": 132.0,
+      "headline": "OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthropic",
+      "summary": "GPT-6.3 Astra can work on problems for over a day and process audio and video directly",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "efff92c8a91c51e4",
+      "category": "tech",
+      "title": "NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over",
+      "original_language": "english",
+      "source": "ibtimes.com",
+      "url": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829",
+      "published_at": "2026-12-13T16:45:00+00:00",
+      "score": 130.8,
+      "headline": "NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over",
+      "summary": "NVIDIA's 80.2% ROIC and triple-digit revenue growth highlight its financial strength. Can AI demand fuel another growth phase in 2027?",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "8f8c7a6b99b2f5f5",
+      "category": "tech",
+      "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?",
+      "original_language": "english",
+      "source": "fool.com",
+      "url": "https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/?source=iedfolrf0000001",
+      "published_at": "2026-12-13T03:00:00+00:00",
+      "score": 128.62,
+      "headline": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?",
+      "summary": "Nvidia's valuation has sunk to bargain levels.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
     }
   ]
 }
