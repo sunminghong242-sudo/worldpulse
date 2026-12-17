@@ -1,28 +1,28 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-17T14:54:28+08:00",
-  "edition": "早报",
+  "updated_at": "2026-12-18T02:13:30+08:00",
+  "edition": "晚报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 1,
-  "feed_failures": 11,
-  "translation_failures": 0,
+  "feed_successes": 2,
+  "feed_failures": 10,
+  "translation_failures": 6,
   "items": [
     {
-      "id": "0fcd4af0c2f09b78",
+      "id": "59b02d731d897893",
       "category": "world",
-      "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-      "original_language": "english",
-      "source": "city.udn.com",
-      "url": "https://city.udn.com/2976/7295372?raid=7301531",
-      "published_at": "2026-12-16T07:30:00+00:00",
-      "score": 132.32,
-      "headline": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
-      "summary_basis": "仅有标题",
-      "display_language": "English",
+      "title": "【 禁聞 】 甘肅地震震碎脫貧神話 土坯房成片倒塌 | 甘肅會寧地震 | 土坯房倒塌 | 廢墟",
+      "original_language": "chinese",
+      "source": "ntdtv.com",
+      "url": "https://www.ntdtv.com/b5/2026/12/16/a104159693.html",
+      "published_at": "2026-12-16T21:15:00+00:00",
+      "score": 126.01,
+      "headline": "【 禁聞 】 甘肅地震震碎脫貧神話 土坯房成片倒塌",
+      "summary": "12月14日清晨，甘肅白銀市會寧縣發生5.8級地震，大量土坯房被震成廢墟，造成逾200人死傷。災民在嚴寒中物資短缺，求援無門。災難現場曝光了西北農村長期被忽視的貧困現狀，引爆輿論對地方政府資源錯配、重政績輕民生的「人禍」質疑。",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
       "translation_status": "original"
     },
     {
@@ -36,7 +36,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-17T06:54:28.000459+00:00",
+      "published_at": "2026-12-17T18:13:30.726185+00:00",
       "score": 199
     },
     {
@@ -50,7 +50,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-17T06:54:28.000459+00:00",
+      "published_at": "2026-12-17T18:13:30.726185+00:00",
       "score": 198
     },
     {
@@ -64,23 +64,8 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-17T06:54:28.000459+00:00",
+      "published_at": "2026-12-17T18:13:30.726185+00:00",
       "score": 197
-    },
-    {
-      "id": "1699c2f154f7dc39",
-      "category": "gaming",
-      "title": "云南砚山 ： 垃圾 烧 出洁净蒸汽 循环经济激活绿色热源",
-      "original_language": "chinese",
-      "source": "farmer.com.cn",
-      "url": "https://www.farmer.com.cn/general/0/NEWS1395594INZCUYLEAFOWT",
-      "published_at": "2026-12-16T05:30:00+00:00",
-      "score": 138.45,
-      "headline": "云南砚山 ： 垃圾 烧 出洁净蒸汽 循环经济激活绿色热源",
-      "summary": "云南砚山：垃圾“烧”出洁净蒸汽 循环经济激活绿色热源 - 农民日报数字报，权威发布，及时全面的“三农”新闻资讯。",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
     },
     {
       "id": "8f1a8d8572e5a489",
@@ -90,11 +75,26 @@
       "source": "gamerant.com",
       "url": "https://gamerant.com/free-to-play-games-like-apex-legends/",
       "published_at": "2026-12-16T21:15:00+00:00",
-      "score": 136.9,
+      "score": 130.01,
       "headline": "6 Free - to - Play Shooters Like Apex Legends , Ranked",
       "summary": "Compare six free Apex Legends alternatives by squad gameplay, competitive appeal, and anti-cheat measures.",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "1699c2f154f7dc39",
+      "category": "gaming",
+      "title": "云南砚山 ： 垃圾 烧 出洁净蒸汽 循环经济激活绿色热源",
+      "original_language": "chinese",
+      "source": "farmer.com.cn",
+      "url": "https://www.farmer.com.cn/general/0/NEWS1395594INZCUYLEAFOWT",
+      "published_at": "2026-12-16T05:30:00+00:00",
+      "score": 129.16,
+      "headline": "云南砚山 ： 垃圾 烧 出洁净蒸汽 循环经济激活绿色热源",
+      "summary": "云南砚山：垃圾“烧”出洁净蒸汽 循环经济激活绿色热源 - 农民日报数字报，权威发布，及时全面的“三农”新闻资讯。",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
       "translation_status": "original"
     },
     {
@@ -105,7 +105,7 @@
       "source": "dl.3dmgame.com",
       "url": "https://dl.3dmgame.com/pc/154370.html",
       "published_at": "2026-12-16T07:30:00+00:00",
-      "score": 135.52,
+      "score": 128.62,
       "headline": "冬日须语英文版下载 - Winter Whiskers免安装英文版下载",
       "summary": "《冬日须语（Winter Whiskers）》是由Mango Leaf Games开发并发行的一款以海滨小镇除雪与蒸汽管网修复为核心的休闲模拟游戏。一场突如其来的暴风雪打乱了冬日庆典的筹备工作，玩家需要清理积雪、恢复供暖，并帮助居民重新连接被风雪阻断的社区。",
       "summary_basis": "媒体页面简介",
@@ -125,21 +125,6 @@
       "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
       "summary_basis": "仅有标题",
       "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "e5443c384ad8d103",
-      "category": "sports",
-      "title": "台東豐榮豐樂區段徵收竣工 住宅區土地7 . 4公頃",
-      "original_language": "chinese",
-      "source": "ec.ltn.com.tw",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5674363",
-      "published_at": "2026-12-16T05:30:00+00:00",
-      "score": 132.45,
-      "headline": "台東豐榮豐樂區段徵收竣工",
-      "summary": "〔記者黃明堂／台東報導〕台東縣政府為緩解市區發展飽和壓力，滿足居住空間需求，推動總面積約 11.77 公頃的豐榮、豐樂（南區）區段徵收工程，今天舉行竣工典禮。全區開發面積約11.77公頃，住宅區",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
       "translation_status": "original"
     }
   ]
