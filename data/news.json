@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-20T01:28:22+08:00",
-  "edition": "晚报",
+  "updated_at": "2026-12-20T13:55:43+08:00",
+  "edition": "早报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 1,
-  "feed_failures": 11,
+  "feed_successes": 2,
+  "feed_failures": 10,
   "translation_failures": 1,
   "items": [
     {
@@ -21,7 +21,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-19T17:28:22.195709+00:00",
+      "published_at": "2026-12-20T05:55:43.231511+00:00",
       "score": 199
     },
     {
@@ -35,7 +35,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-19T17:28:22.195709+00:00",
+      "published_at": "2026-12-20T05:55:43.231511+00:00",
       "score": 198
     },
     {
@@ -49,7 +49,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-19T17:28:22.195709+00:00",
+      "published_at": "2026-12-20T05:55:43.231511+00:00",
       "score": 197
     },
     {
@@ -62,7 +62,7 @@
       "published_at": "2026-12-19T01:00:00+00:00",
       "score": 126.71,
       "headline": "Atlantic . Net CEO : 10 Tech Predictions That Will Shape AI , Cybersecurity and Infrastructure in 2027",
-      "summary": "/PRNewswire/ -- As 2026 draws to a close, the technology industry is poised for another transformative year, marked by market corrections, emerging in…",
+      "summary": "In the news release, Atlantic.Net CEO: 10 Tech Predictions That Will Shape AI, Cybersecurity and Infrastructure in 2027, issued 18-Dec-2026 by Atlanti…",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
       "translation_status": "original"
@@ -78,6 +78,81 @@
       "score": 124.31,
       "headline": "Artificial Is The Best Social Network Sequel Of 2026 , Not The Social Reckoning",
       "summary": "Luca Guadagnino's Artificial is a better thematic continuation of The Social Network than the movie's actual follow-up, The Social Reckoning.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "34a6dcb7427aab32",
+      "category": "finance",
+      "title": "楊金龍駁9月誤判 ！ 認央行 「 預防性 」 升半碼 利率逐季看 | ETtoday財經雲",
+      "original_language": "chinese",
+      "source": "finance.ettoday.net",
+      "url": "https://finance.ettoday.net/news/3290601",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "score": 123.0,
+      "headline": "楊金龍駁9月誤判 ！ 認央行 「 預防性 」 升半碼 利率逐季看",
+      "summary": "央行17日宣布升息半碼，終結利率連10凍，總裁楊金龍表示，此次屬於預防性升息，因10月後物價上漲品項及權重擴大，需防範成本壓力擴散與通膨預期攀升。今年通膨預測上修至2.07%，但尚未失控；是否啟動升息循環仍待觀察，利率決策將一季一季檢視。(央行升息半碼,楊金龍,預防性升息,升息循環)",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
+      "translation_status": "original"
+    },
+    {
+      "id": "28b7a1b6dda410df",
+      "category": "finance",
+      "title": "台央行升息半碼 房市管制4大鬆綁 | 中央銀行 | 選擇性信用管制",
+      "original_language": "chinese",
+      "source": "ntdtv.com",
+      "url": "https://www.ntdtv.com/b5/2026/12/17/a104159921.html",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "score": 121.8,
+      "headline": "台央行升息半碼 房市管制4大鬆綁",
+      "summary": "中央銀行今天舉行第4季理監事會，決議升息半碼，符合市場預期，重貼現率2.125%為金融海嘯以來最高水準。",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
+      "translation_status": "original"
+    },
+    {
+      "id": "784a128b44a54b8b",
+      "category": "finance",
+      "title": "央行睽違10季升息半碼 ！ 牽動民眾荷包4大影響一次看 | ETtoday財經雲",
+      "original_language": "chinese",
+      "source": "finance.ettoday.net",
+      "url": "https://finance.ettoday.net/news/3290591",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "score": 120.6,
+      "headline": "央行睽違10季升息半碼 ！ 牽動民眾荷包4大影響一次看",
+      "summary": "為防範成本上漲壓力擴散及通膨預期攀升，可能引發的第二輪通膨效應，中央銀行在今（17日）、2026年第4季理監事聯席會議決議升息半碼（0.125百分點）；央行睽違10季決議升息對民眾荷包有什麼影響？《ETtoday新聞雲》整理帶大家一次掌握。(央行升息,房貸試算,存款利息,台股影響,保單利率)",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
+      "translation_status": "original"
+    },
+    {
+      "id": "83794783ded24337",
+      "category": "sports",
+      "title": "Alice Huang spotted in Shanghai as she attempts to rebuild business after Jensen Huang affair row : Report",
+      "original_language": "english",
+      "source": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/us-news/alice-huang-spotted-in-shanghai-as-she-attempts-to-rebuild-business-after-nvidia-jensen-huang-affair-row-report-101797634586628.html",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "score": 127.36,
+      "headline": "Alice Huang spotted in Shanghai as she attempts to rebuild business after Jensen Huang affair row : Report",
+      "summary": "Alice Huang is said to spend most of her time in Shanghai, although she has also been spotted in Beijing, as per the New York Post report.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "94c2f5d2a13dd04e",
+      "category": "sports",
+      "title": "Cadillac F1 opens huge new US headquarters as 2030 engine project gathers pace",
+      "original_language": "english",
+      "source": "planetf1.com",
+      "url": "https://www.planetf1.com/news/cadillac-f1-new-us-headquarters-2030-engine-project",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "score": 126.16,
+      "headline": "Cadillac F1 opens huge new US headquarters as 2030 engine project gathers pace",
+      "summary": "GM Performance Power Units has officially opened its new headquarters in the US, marking another big step forward for Cadillac.",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
       "translation_status": "original"
