@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-24T03:28:25+08:00",
-  "edition": "晚报",
+  "updated_at": "2026-12-24T15:05:09+08:00",
+  "edition": "早报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 0,
-  "feed_failures": 12,
-  "translation_failures": 0,
+  "feed_successes": 1,
+  "feed_failures": 11,
+  "translation_failures": 1,
   "items": [
     {
       "id": "3c2d86fe20c15720",
@@ -21,7 +21,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-23T19:28:25.521178+00:00",
+      "published_at": "2026-12-24T07:05:09.146032+00:00",
       "score": 199
     },
     {
@@ -35,7 +35,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-23T19:28:25.521178+00:00",
+      "published_at": "2026-12-24T07:05:09.146032+00:00",
       "score": 198
     },
     {
@@ -49,8 +49,23 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-23T19:28:25.521178+00:00",
+      "published_at": "2026-12-24T07:05:09.146032+00:00",
       "score": 197
+    },
+    {
+      "id": "59401f15d6647f90",
+      "category": "tech",
+      "title": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
+      "original_language": "english",
+      "source": "whec.com",
+      "url": "https://www.whec.com/ap-top-news/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/",
+      "published_at": "2026-12-24T01:15:00+00:00",
+      "score": 132.65,
+      "headline": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
+      "summary": "Public pressure is growing for new guardrails on artificial intelligence.",
+      "summary_basis": "媒体页面简介",
+      "display_language": "English",
+      "translation_status": "original"
     },
     {
       "id": "d37fd775931009ae",
@@ -60,26 +75,11 @@
       "source": "bostonherald.com",
       "url": "https://www.bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls/",
       "published_at": "2026-12-22T18:15:00+00:00",
-      "score": 131.58,
+      "score": 123.52,
       "headline": "China warns of countermeasures if US proceeds with AI export controls",
       "summary": "China warned of possible countermeasures after Congress passed a bill restricting the export of advanced computer chips to China.",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "24c8f8089a61fb78",
-      "category": "finance",
-      "title": "澳大利亞經濟是否已陷入輕度衰退 ？",
-      "original_language": "chinese",
-      "source": "hkcna.hk",
-      "url": "https://www.hkcna.hk/hk/content/s6b2a447de4b0a99eedc7149d.html",
-      "published_at": "2026-12-22T18:15:00+00:00",
-      "score": 131.28,
-      "headline": "澳大利亞經濟是否已陷入輕度衰退 ？",
-      "summary": "澳大利亞金融服務公司AMP於12月21日指出，澳經濟可能已經開始萎縮。物價上漲、利率走高，加上樓市降溫，讓家庭花錢更謹慎，也拖累了整體經濟增長。這家金融公司的預測是否過於悲觀？還是澳大利亞的經濟真的會陷入輕度衰退？",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
       "translation_status": "original"
     }
   ]
