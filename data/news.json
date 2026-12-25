@@ -1,30 +1,15 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-25T15:26:47+08:00",
-  "edition": "早报",
+  "updated_at": "2026-12-26T03:12:56+08:00",
+  "edition": "晚报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 2,
-  "feed_failures": 10,
-  "translation_failures": 4,
+  "feed_successes": 1,
+  "feed_failures": 11,
+  "translation_failures": 1,
   "items": [
-    {
-      "id": "c534097dad7a24cd",
-      "category": "world",
-      "title": "2027年全球4處戰火難息 ？ 路透揭從伊朗到烏克蘭 「 停戰難題 」 - 國際",
-      "original_language": "chinese",
-      "source": "chinatimes.com",
-      "url": "https://www.chinatimes.com/realtimenews/20261224001246-260408",
-      "published_at": "2026-12-24T01:15:00+00:00",
-      "score": 134.93,
-      "headline": "2027年全球4處戰火難息 ？ 路透揭從伊朗到烏克蘭 「 停戰難題 」 - 國際",
-      "summary": "世界即將邁入2027年，從伊朗、加薩、黎巴嫩到烏克蘭，4處戰火為何難息？路透社分析，伊朗雖遭美國與以色列重創，卻不願在核問題上讓川普取得外交勝利；在加薩與黎巴嫩，哈瑪斯與真主黨的武裝問題仍可能讓戰火重燃。",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
     {
       "id": "2b14ace252828845",
       "category": "world",
@@ -41,21 +26,6 @@
       "translation_status": "original"
     },
     {
-      "id": "545588d6907f0467",
-      "category": "world",
-      "title": "開戰近5年來首次 ！ 俄烏耶誕節停火正式生效 | 國際焦點 | 全球",
-      "original_language": "chinese",
-      "source": "udn.com",
-      "url": "https://udn.com/news/story/6809/9959325",
-      "published_at": "2026-12-24T01:15:00+00:00",
-      "score": 131.33,
-      "headline": "開戰近5年來首次 ！ 俄烏耶誕節停火正式生效",
-      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
-      "summary_basis": "仅有标题",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
       "id": "3c2d86fe20c15720",
       "category": "youth",
       "platform": "小红书",
@@ -66,7 +36,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-25T07:26:47.778919+00:00",
+      "published_at": "2026-12-25T19:12:56.114249+00:00",
       "score": 199
     },
     {
@@ -80,7 +50,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-25T07:26:47.778919+00:00",
+      "published_at": "2026-12-25T19:12:56.114249+00:00",
       "score": 198
     },
     {
@@ -94,7 +64,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-25T07:26:47.778919+00:00",
+      "published_at": "2026-12-25T19:12:56.114249+00:00",
       "score": 197
     },
     {
@@ -113,21 +83,6 @@
       "translation_status": "original"
     },
     {
-      "id": "59401f15d6647f90",
-      "category": "tech",
-      "title": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
-      "original_language": "english",
-      "source": "whec.com",
-      "url": "https://www.whec.com/ap-top-news/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/",
-      "published_at": "2026-12-24T01:15:00+00:00",
-      "score": 125.73,
-      "headline": "Facing AI fears , Trump task force says in new memo it will enforce laws to protect Americans",
-      "summary": "Public pressure is growing for new guardrails on artificial intelligence.",
-      "summary_basis": "媒体页面简介",
-      "display_language": "English",
-      "translation_status": "original"
-    },
-    {
       "id": "51f108380b053594",
       "category": "tech",
       "title": "OpenAI set to relaunch AI model whose agents got married",
@@ -140,6 +95,36 @@
       "summary": "OpenAI will tighten controls before resuming internal use of an experimental AI model whose agents built a virtual world for a group wedding.",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
+      "translation_status": "original"
+    },
+    {
+      "id": "0268247dd6900494",
+      "category": "sports",
+      "title": "践行 健康第一 理念 赋能学子向阳成长 双牌县扎实推进中小学生身心健康教育工作侧记",
+      "original_language": "chinese",
+      "source": "baijiahao.baidu.com",
+      "url": "https://baijiahao.baidu.com/s?id=1885541974711203395",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "score": 142.59,
+      "headline": "践行 健康第一 理念 赋能学子向阳成长 双牌县扎实推进中小学生身心健康教育工作侧记",
+      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
+      "summary_basis": "仅有标题",
+      "display_language": "中文",
+      "translation_status": "original"
+    },
+    {
+      "id": "ac3724835817b172",
+      "category": "sports",
+      "title": "加斯奎特转战板式网球 ， 十站七冠并兼任教练",
+      "original_language": "chinese",
+      "source": "163.com",
+      "url": "https://www.163.com/dy/article/LESUNLAO0549BAP0.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "score": 128.48,
+      "headline": "加斯奎特转战板式网球 ， 十站七冠并兼任教练",
+      "summary": "加斯奎特转战板式网球，十站七冠并兼任教练,法国,网球赛,加斯奎特,总决赛冠军",
+      "summary_basis": "媒体页面简介",
+      "display_language": "中文",
       "translation_status": "original"
     }
   ]
