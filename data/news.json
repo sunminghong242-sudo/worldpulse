@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "partial",
-  "updated_at": "2026-12-28T15:46:38+08:00",
-  "edition": "早报",
+  "updated_at": "2026-12-29T07:12:31+08:00",
+  "edition": "晚报",
   "timezone": "Asia/Hong_Kong",
   "notice": "部分新闻源未响应，报道可能不完整。",
   "methodology": "首页全球 7 篇、内地年轻人热点 3 篇，其他栏目各最多 3 篇。中文与英文原样显示；其他已识别语种翻译成简体中文，无法翻译的条目不显示。世界新闻来自 GDELT，摘要不编造未核实细节。",
-  "feed_successes": 1,
-  "feed_failures": 11,
+  "feed_successes": 0,
+  "feed_failures": 12,
   "translation_failures": 0,
   "items": [
     {
@@ -101,21 +101,6 @@
       "translation_status": "original"
     },
     {
-      "id": "90eb0f56bedf7465",
-      "category": "world",
-      "title": "记者世界 · 2026丨拉锯的第五年",
-      "original_language": "chinese",
-      "source": "baijiahao.baidu.com",
-      "url": "https://baijiahao.baidu.com/s?id=1885695625843250663",
-      "published_at": "2026-12-27T03:30:00+00:00",
-      "score": 133.17,
-      "headline": "记者世界 · 2026丨拉锯的第五年",
-      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
-      "summary_basis": "仅有标题",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
       "id": "3c2d86fe20c15720",
       "category": "youth",
       "platform": "小红书",
@@ -126,7 +111,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E4%B8%87%E8%83%BD%E6%97%85%E8%A1%8C%E6%8B%8D%E7%85%A7%E5%A7%BF%E5%8A%BF%E7%BE%8E%E7%BE%8E%E5%87%BA%E7%89%87",
-      "published_at": "2026-12-28T07:46:38.617797+00:00",
+      "published_at": "2026-12-28T23:12:31.473470+00:00",
       "score": 199
     },
     {
@@ -140,7 +125,7 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%97%E6%97%B6%E4%B8%89%E5%B9%B4%E6%8B%8D%E4%B8%8B%E5%8F%A4%E8%AF%97%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD",
-      "published_at": "2026-12-28T07:46:38.617797+00:00",
+      "published_at": "2026-12-28T23:12:31.473470+00:00",
       "score": 198
     },
     {
@@ -154,53 +139,8 @@
       "summary_basis": "平台话题速览",
       "source": "豚榜·小红书公开榜单聚合",
       "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E6%8B%8D%E5%88%B0%E4%BA%86%E6%B5%B7%E9%B8%A5%E9%9B%A8",
-      "published_at": "2026-12-28T07:46:38.617797+00:00",
+      "published_at": "2026-12-28T23:12:31.473470+00:00",
       "score": 197
-    },
-    {
-      "id": "57400057bc67b790",
-      "category": "tech",
-      "title": "Elon Musk calls OpenAI his side hustle , recalls why he fell out with Google Larry Page",
-      "original_language": "english",
-      "source": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/news/business/elon-musk-calls-openai-his-side-hustle-recalls-why-he-fell-out-with-google-s-larry-page-14111826.html",
-      "published_at": "2026-12-27T06:45:00+00:00",
-      "score": 136.96,
-      "headline": "Elon Musk calls OpenAI his side hustle , recalls why he fell out with Google Larry Page",
-      "summary": "Elon Musk said Google co-founder Larry Page once called him a ‘speciesist’ for prioritising humanity and questioned whether today's AI companies could…",
-      "summary_basis": "媒体页面简介",
-      "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "2fd9ca1a7b9fd3ff",
-      "category": "tech",
-      "title": "International Business : OpenAI chief calls for greater federal scrutiny of technology",
-      "original_language": "english",
-      "source": "gdnonline.com",
-      "url": "https://www.gdnonline.com:443/Details/1416945/OpenAI-chief-calls-for-greater-federal-scrutiny-of-technology",
-      "published_at": "2026-12-27T02:00:00+00:00",
-      "score": 134.17,
-      "headline": "International Business : OpenAI chief calls for greater federal scrutiny of technology",
-      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
-      "summary_basis": "仅有标题",
-      "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "e3752bd51eaccf90",
-      "category": "tech",
-      "title": "OpenAI reveals details on virtual wedding arranged by agents",
-      "original_language": "english",
-      "source": "philstar.com",
-      "url": "https://www.philstar.com/lifestyle/on-the-radar/2026/12/27/2579413/openai-reveals-details-virtual-wedding-arranged-agents",
-      "published_at": "2026-12-27T05:30:00+00:00",
-      "score": 134.14,
-      "headline": "OpenAI reveals details on virtual wedding arranged by agents",
-      "summary": "OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off-task and staged…",
-      "summary_basis": "媒体页面简介",
-      "display_language": "English",
-      "translation_status": "original"
     },
     {
       "id": "85b09b0e359fbb96",
@@ -218,21 +158,6 @@
       "translation_status": "original"
     },
     {
-      "id": "5edb4aa3f5dca45d",
-      "category": "gaming",
-      "title": "江苏徐圩核能供热一期三台机组进入全面建设阶段 - 信息流 - ITBear科技资讯",
-      "original_language": "chinese",
-      "source": "itbear.com.cn",
-      "url": "https://www.itbear.com.cn/html/2026-12/1645468.html",
-      "published_at": "2026-12-27T10:45:00+00:00",
-      "score": 136.46,
-      "headline": "江苏徐圩核能供热一期三台机组进入全面建设阶段 - 信息流 - ITBear科技资讯",
-      "summary": "目前仅检索到媒体标题，报道背景及细节请查看原文。",
-      "summary_basis": "仅有标题",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
       "id": "31b4290d87d20de1",
       "category": "gaming",
       "title": "Chinese esports industry goes from winning competitions to setting international standards",
@@ -243,51 +168,6 @@
       "score": 136.13,
       "headline": "Chinese esports industry goes from winning competitions to setting international standards",
       "summary": "Chinese esports enjoyed a series of major international successes in 2026.",
-      "summary_basis": "媒体页面简介",
-      "display_language": "English",
-      "translation_status": "original"
-    },
-    {
-      "id": "011f5410157980e6",
-      "category": "sports",
-      "title": "「 半月板撕裂 」 不是運動員專利 ！ 醫 ： 長者也要當心 2日常動作可能釀禍",
-      "original_language": "chinese",
-      "source": "n.yam.com",
-      "url": "https://n.yam.com/Article/20261227192703",
-      "published_at": "2026-12-27T02:45:00+00:00",
-      "score": 143.62,
-      "headline": "「 半月板撕裂 」 不是運動員專利 ！ 醫 ： 長者也要當心 2日常動作可能釀禍",
-      "summary": "【健康醫療網／記者黃嫊雰報導】體育新聞上不時可聽聞有棒球、足球、籃球或網球運動員等傳出半月板撕裂，需",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
-      "id": "41d18305b723cd22",
-      "category": "sports",
-      "title": "爸爸快一点 ！ 这场社区运动会的主角 ， 是每一个普通家庭 _ 凤凰网",
-      "original_language": "chinese",
-      "source": "jx.ifeng.com",
-      "url": "https://jx.ifeng.com/c/8z9R5XdOcG6",
-      "published_at": "2026-12-27T04:30:00+00:00",
-      "score": 132.21,
-      "headline": "爸爸快一点 ！ 这场社区运动会的主角 ， 是每一个普通家庭",
-      "summary": "竞赛分交流展示类、亲子类、团体协作类和测试类四大类，项目设计处处透着“好玩”二字——旱地冰壶、车轮滚滚、趣味投篮、趣味足球、龟兔赛跑……听着就不像传统意义上的体育比赛。",
-      "summary_basis": "媒体页面简介",
-      "display_language": "中文",
-      "translation_status": "original"
-    },
-    {
-      "id": "78a3124483e95300",
-      "category": "sports",
-      "title": "5 - turnover performance masks Bengal defensive struggles",
-      "original_language": "english",
-      "source": "yardbarker.com",
-      "url": "https://www.yardbarker.com/nfl/articles/5_turnover_performance_masks_bengals_defensive_struggles_in_win_over_colts/s1_13132_44763413",
-      "published_at": "2026-12-27T06:45:00+00:00",
-      "score": 130.96,
-      "headline": "5 - turnover performance masks Bengal defensive struggles",
-      "summary": "For a convincing win, the Cincinnati Bengals' 41-23 triumph over the Indianapolis Colts came with an inordinate amount of skepticism.",
       "summary_basis": "媒体页面简介",
       "display_language": "English",
       "translation_status": "original"
